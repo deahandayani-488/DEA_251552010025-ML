@@ -1,0 +1,50 @@
+{
+  "dengan_momentum": {
+    "eksperimen": "dengan_momentum",
+    "beta": 0.8,
+    "pos_weight": 18.1257,
+    "best_threshold_val": 0.9007,
+    "best_f1_val": 0.703,
+    "test_precision": 0.6047,
+    "test_recall": 0.6667,
+    "test_f1": 0.6341,
+    "test_pr_auc": 0.6227,
+    "confusion_matrix": [
+      [
+        1388,
+        34
+      ],
+      [
+        26,
+        52
+      ]
+    ],
+    "grad_check_max_rel_err": 3.4565107472465324e-09,
+    "final_train_loss": 0.1465,
+    "final_val_loss": 1.7747
+  },
+  "tanpa_momentum": {
+    "eksperimen": "tanpa_momentum",
+    "beta": 0.0,
+    "pos_weight": 18.1257,
+    "best_threshold_val": 0.9198,
+    "best_f1_val": 0.6707,
+    "test_precision": 0.622,
+    "test_recall": 0.6538,
+    "test_f1": 0.6375,
+    "test_pr_auc": 0.6394,
+    "confusion_matrix": [
+      [
+        1391,
+        31
+      ],
+      [
+        27,
+        51
+      ]
+    ],
+    "grad_check_max_rel_err": null,
+    "final_train_loss": 0.1632,
+    "final_val_loss": 1.1541
+  }
+}
